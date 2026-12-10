@@ -1,0 +1,14 @@
+data/
+__pycache__/
+*.py[cod]
+*.db*
+*.sqlite*
+*.log
+*.bak
+.env
+.env.*
+backup*/
+models/*.caffemodel
+models/*.prototxt
+*.pem
+*.key

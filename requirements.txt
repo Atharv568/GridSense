@@ -1,0 +1,2 @@
+# Raspberry Pi OS system packages: python3-opencv, python3-picamera2
+# Other application dependencies are Python standard library.
